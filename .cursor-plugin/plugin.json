@@ -1,7 +1,7 @@
 {
   "name": "aiguild",
-  "description": "Preview Discord server layouts designed with your AI, search server and system templates, and find Discord servers to join. Read-only, no sign-in.",
-  "version": "1.1.0",
+  "description": "Build and run Discord servers with your AI: preview layouts, search templates and servers, then read and change servers you manage (channels, roles, tickets, giveaways…) after you confirm each change.",
+  "version": "1.2.0",
   "author": {
     "name": "AiGuild",
     "email": "contact@aiguild.me"
@@ -9,6 +9,13 @@
   "homepage": "https://aiguild.me/en/ai-apps",
   "repository": "https://github.com/sachamt/aiguild-mcp",
   "license": "MIT",
-  "keywords": ["discord", "discord-server", "server-builder", "templates", "community", "mcp"],
+  "keywords": [
+    "discord",
+    "discord-server",
+    "server-builder",
+    "templates",
+    "community",
+    "mcp"
+  ],
   "logo": "assets/logo.png"
 }
